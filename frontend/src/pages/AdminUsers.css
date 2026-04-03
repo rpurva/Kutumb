@@ -1,0 +1,118 @@
+.adminuserscontainer {
+  max-width: 1300px;
+  margin: 50px auto;
+  padding: 35px 20px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.4);
+  height: auto;
+}
+
+.pagetitle {
+  font-size: 28px;
+  font-weight: 700;
+  color: #1B4332;
+  margin-bottom: 20px;
+}
+
+.carrd {
+  background: #fff;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+  margin-bottom: 20px;
+}
+.btnsecurity{
+  padding: 10px;
+  background-color: teal;
+  border: none;
+  border-radius: 12px;
+  margin: 10px;
+  color: white;
+}
+.tablewrapper {
+  overflow-x:visible;
+}
+
+.customtablee {
+ width:1250px;
+border-collapse: collapse;
+height: auto;
+}
+
+.customtablee th,
+.customtablee td {
+  padding: 12px;
+  text-align: left;
+}
+
+.customtablee th {
+  background-color:#f8d784 ;
+  color: black;
+  border: 1px solid black;
+  
+}
+
+.customtablee tr:nth-child(even) {
+  background-color: #f5f5f5;
+  padding: 5px;
+  height:30px ;
+}
+
+.customtablee tr:hover {
+  background-color: #e0f2f1;
+}
+
+.actions-cell button {
+  margin-right: 5px;
+}
+
+.modal-overlay {
+  position: fixed;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background: rgba(0,0,0,0.4);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.modal-box {
+  background: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  width: 100px;
+}
+
+.modal-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.alert-box {
+  background-color: #e0f2f1;
+  color: #022416;
+  padding: 10px 15px;
+  border-radius: 6px;
+  margin-bottom: 15px;
+}
+
+.search-input {
+  margin-bottom: 15px;
+}
+.editbtn{
+  padding: 10px;
+  background-color:rgb(2, 94, 102) ;
+  border-radius: 12px;
+  border: none;
+  color: white;
+}
+.formcontrol{
+  border:1px solid black;
+  width: 1250px;
+  margin-bottom: 10px;
+  border-radius: 5px;
+}

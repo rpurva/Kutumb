@@ -1,0 +1,82 @@
+.fac-container{
+   max-width: 1400px;
+  margin: 50px auto;
+  padding: 25px 20px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.4);
+}
+.facility-form input,
+.facility-form button {
+  margin-bottom: 12px;
+  padding: 8px 12px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+  gap: 10px;
+  margin:5px;
+}
+
+.facility-form button {
+  background-color: #d17f60;
+  color: white;
+  border:none;
+  cursor: pointer;
+}
+
+.facility-form button:hover {
+  background-color: #244A4F;
+}
+
+.fac-table tbody tr:hover {
+  background-color: #f1f3f5;
+  transition: 0.2s;
+  cursor: pointer;
+
+ 
+}
+
+.fac-table thead,tr,td{
+ 
+   border:1px solid black;
+   width:400px;
+   padding: 20px;
+   height: 10px;
+}
+.fac-btn{
+  padding: 5px;
+  margin:5px;
+  margin-left: 85px;
+  background-color:#096c6c;
+  color:white;
+  width:100px;
+  border: none;
+  border-radius: 8px;
+}
+.status-btn {
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-weight: 600;
+  border: none;
+  transition: 0.2s;
+}
+
+
+.active-btn {
+  background-color: #2e8405; 
+  color: white;
+}
+
+.active-btn:hover {
+  background-color:#557054 ;
+}
+
+
+.inactive-btn {
+  background-color: #adb5bd;
+  color: white;
+}
+
+.inactive-btn:hover {
+  background-color: #868e96;
+}

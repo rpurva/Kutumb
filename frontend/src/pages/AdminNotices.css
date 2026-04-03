@@ -1,0 +1,149 @@
+/* Body & container */
+.notice-container {
+  max-width: 1000px;
+  margin: 40px auto;
+  padding: 25px 20px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.4);
+}
+
+.dashboard-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 28px;
+  font-weight: 700;
+  color: #1B4332;
+  margin-bottom: 30px;
+  text-align: center;
+ 
+}
+
+/* Success / Error Alert */
+.alert {
+  text-align: center;
+  font-weight: 500;
+  border-radius: 8px;
+  padding: 10px;
+  margin-bottom: 20px;
+}
+
+/* Form Styling */
+.notice-form {
+  margin-bottom: 40px;
+  background: #f3efe8;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+
+.notice-input {
+  width: 100%;
+  padding: 12px 15px;
+  margin-bottom: 12px;
+  border: 1px solid #171717;
+  border-radius: 10px;
+  font-size: 14px;
+  transition: all 0.3s;
+}
+
+.notice-input:focus {
+  border-color: #2D6A4F;
+  box-shadow: 0 0 0 3px rgba(45,106,79,0.1);
+  outline: none;
+}
+
+/* Post Button */
+.notice-btn {
+  width: 100%;
+  padding: 12px;
+  background: linear-gradient(135deg, #1B4332, #2D6A4F);
+  color: #FDF8F1;
+  font-weight: 700;
+  border-radius: 12px;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s;
+  height: 45px;
+  text-align: center;
+}
+
+.notice-btn:hover {
+  transform: translateY(-2px);
+  filter: brightness(1.1);
+}
+
+/* Notices List */
+.notice-list {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.notice-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  background: #fff;
+  padding: 10px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+  border: 2px solid #2D6A4F; 
+  transition: transform 0.2s;
+  
+}
+
+.notice-card:hover {
+  transform: translateY(-3px);
+}
+
+.notice-card h5 {
+  margin: 0;
+  font-weight: 700;
+  color: #1B4332;
+}
+
+.notice-card p {
+  margin: 5px 0;
+  color: #555;
+}
+
+.notice-card small {
+  color: #64748b;
+}
+
+/* Delete Button */
+.notice-delete-btn {
+  background: #E76F51; /* terracotta */
+  color: white;
+  border: none;
+  margin:20px;
+  padding: 6px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.notice-delete-btn:hover {
+  background: #d65a3b;
+}
+
+/* Empty State */
+.empty-state {
+  text-align: center;
+  padding: 40px;
+  color: #5D574F;
+  background: #FDFBF7;
+  border-radius: 12px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .dashboard-title {
+    font-size: 22px;
+  }
+
+  .notice-card {
+    flex-direction: column;
+    gap: 10px;
+  }
+}

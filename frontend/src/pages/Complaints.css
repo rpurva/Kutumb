@@ -1,0 +1,299 @@
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  
+}
+.complaints-container {
+  min-height: 80vh;
+  padding: 40px 20px;
+   /* background:white;  */
+  font-family: 'Inter', 'Noto Sans', sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+
+.complaints-card {
+  background: #ffffff;
+  padding: 35px;
+  border-radius: 20px;
+  width: 100%;
+  max-width: 650px;
+  box-shadow: 0 12px 40px rgba(27, 67, 50, 0.08);
+  
+  border: none;
+
+}
+
+/* Card Title */
+.complaints-card h3 {
+  text-align: center;
+  margin-bottom: 25px;
+  font-family: 'Playfair Display', serif;
+  font-size: 28px;
+  font-weight: 700;
+  color: #1B4332; /* Deep Forest Green */
+}
+
+/* Labels */
+.complaints-card label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 8px;
+  color: #5D574F; /* Earthy Brown/Clay */
+  font-size: 0.9rem;
+}
+
+/* Inputs & Textarea */
+.complaints-card input,
+.complaints-card textarea {
+  width: 100%;
+  padding: 12px 15px;
+  border-radius: 10px;
+  border: 1px solid #E2E8F0;
+  background-color: #FAFAFA;
+  margin-bottom: 20px;
+  font-size: 15px;
+  transition: all 0.3s ease;
+}
+
+.complaints-card input:focus,
+.complaints-card textarea:focus {
+  border-color: #2D6A4F; /* Leaf Green Focus */
+  background-color: #fff;
+  box-shadow: 0 0 0 3px rgba(45, 106, 79, 0.1);
+  outline: none;
+}
+
+/* Submit Button */
+.complaints-card button {
+  width: 100%;
+  padding: 14px;
+  /* Royal Indian Green Gradient */
+  background: linear-gradient(135deg, #1B4332, #2D6A4F);
+  color: #FDF8F1;
+  font-weight: 700;
+  font-size: 16px;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: all 0.3s;
+  box-shadow: 0 6px 15px rgba(27, 67, 50, 0.2);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.complaints-card button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(27, 67, 50, 0.3);
+  filter: brightness(1.1);
+}
+
+/* Complaints List (History Section) */
+.complaints-list {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-top: 30px;
+}
+
+.complaint-card {
+  background: #ffffff;
+  /* Terracotta accent for individual items */
+  border-left: 5px solid #B7410E; 
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.04);
+  transition: transform 0.2s;
+}
+
+.complaint-card:hover {
+  transform: translateX(5px);
+  background-color: #FDFBF7;
+}
+
+.complaint-card h5 {
+  margin-bottom: 5px;
+  color: #1B4332;
+  font-weight: 700;
+  font-size: 1.1rem;
+}
+
+.complaint-card p {
+  font-size: 14px;
+  color: #64748b;
+  margin-bottom: 12px;
+  line-height: 1.5;
+}
+
+/* Status Badges - The "Jewel Tones" */
+.badge {
+  display: inline-block;
+  padding: 4px 12px;
+  border-radius: 50px;
+  font-weight: 700;
+  font-size: 12px;
+  text-transform: uppercase;
+}
+
+.bg-warning { background-color: #FEF3C7; color: #92400E; } /* Soft Gold */
+.bg-primary { background-color: #DBEAFE; color: #1E40AF; } /* Soft Peacock Blue */
+.bg-success { background-color: #D1FAE5; color: #065F46; } /* Soft Emerald Green */
+/* Container Wrapper */
+.complaints-view-wrapper {
+  padding: 40px;
+  background-color: white; /* Sandalwood Cream */
+  min-height: 100vh;
+}
+
+.view-header {
+  margin-bottom: 35px;
+  border-bottom: 2px solid rgba(27, 67, 50, 0.1);
+  padding-bottom: 20px;
+}
+
+.cultural-title {
+  font-family: 'Playfair Display', serif;
+  color: #1B4332; /* Deep Forest Green */
+  font-size: 2.2rem;
+  margin: 0;
+}
+
+.subtitle {
+  color: #5D574F;
+  font-size: 0.95rem;
+  margin-top: 5px;
+}
+
+/* Grid Layout */
+.complaints-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 25px;
+}
+
+/* The Premium Card */
+.complaint-card {
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 4px 20px rgba(27, 67, 50, 0.05);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  border: 1px solid rgba(27, 67, 50, 0.05);
+}
+
+.complaint-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 30px rgba(27, 67, 50, 0.12);
+}
+
+/* Card Elements */
+.card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.category-tag {
+  background: #FDF8F1;
+  color: #B7410E; /* Terracotta */
+  padding: 4px 12px;
+  border-radius: 6px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.card-body h5 {
+  color: #1B4332;
+  font-size: 1.2rem;
+  margin: 10px 0;
+  font-weight: 700;
+}
+
+.card-body p {
+  color: #64748b;
+  font-size: 0.9rem;
+  line-height: 1.6;
+  height: 4.8em; /* Keeps cards uniform */
+  overflow: hidden;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+}
+
+/* Footer Section */
+.card-footer {
+  margin-top: 20px;
+  padding-top: 15px;
+  border-top: 1px solid #f1f1f1;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.date-posted {
+  font-size: 0.8rem;
+  color: #94a3b8;
+}
+
+.view-details-btn {
+  background: none;
+  border: none;
+  color: #2D6A4F;
+  font-weight: 700;
+  cursor: pointer;
+  font-size: 0.85rem;
+}
+
+/* Status Badges (Soft Indian Jewel Tones) */
+.status-pill {
+  padding: 5px 12px;
+  border-radius: 50px;
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+
+.status-pill.pending { background: #FEF3C7; color: #92400E; }
+.status-pill.in-progress { background: #DBEAFE; color: #1E40AF; }
+.status-pill.resolved { background: #D1FAE5; color: #065F46; }
+
+/* Empty State Styling */
+.empty-state {
+  text-align: center;
+  padding: 60px;
+  background: white;
+  border-radius: 20px;
+  color: #5D574F;
+}
+
+.empty-icon {
+  font-size: 3rem;
+  display: block;
+  margin-bottom: 10px;
+}
+.container {
+  max-width: 1200px;
+}
+
+.table-hover tbody tr:hover {
+  background-color: #f1f3f5;
+  cursor: pointer;
+}
+
+.table td, .table th {
+  vertical-align: middle;
+}
+
+.alert {
+  text-align: center;
+  font-weight: 500;
+}
+
+.form-select, .form-control {
+  border-radius: 0.25rem;
+}

@@ -1,0 +1,153 @@
+/* ===== Container ===== */
+.facbook-container {
+  max-width: 1500px;
+  margin-top:50px;
+  margin-left: 15px;
+  padding: 25px 20px;
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.4);
+ 
+ 
+}
+
+/* ===== Title ===== */
+.page-title {
+  font-size: 26px;
+  font-weight: 700;
+  color: #1B4332;
+  margin-top: 50px;
+  margin-bottom: 35px;
+  text-align: center;
+}
+
+/* ===== Alert ===== */
+.alert-box {
+  background: #D1FAE5;
+  color: #065F46;
+  padding: 10px;
+  border-radius: 8px;
+  margin-bottom: 15px;
+  text-align: center;
+  font-weight: 600;
+}
+
+/* ===== Table Wrapper ===== */
+.tablewrap {
+  overflow-x: auto;
+  width:200vh;
+}
+
+/* ===== Table ===== */
+.customtable {
+  width: 200vh;
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.05);
+}
+
+.customtable th {
+  background:#f8d784;
+  color: black;
+  padding: 12px;
+  text-align:center;
+  border: 1px solid black;
+    
+
+}
+
+.customtable td {
+  padding: 12px;
+  border: 1px solid #0e0d0d;
+}
+
+/* Hover */
+.customtable tbody tr:hover {
+  background: #F6FFF9;
+}
+
+/* ===== Status Pills ===== */
+.status-pill {
+  padding: 5px 12px;
+  border-radius: 50px;
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: capitalize;
+}
+
+.status-pill.confirmed {
+  background: #D1FAE5;
+  color: #065F46;
+}
+.status-pill.approved{
+  background: #b9ebfc;
+  color: #04597d;
+}
+
+.status-pill.rejected {
+  background: #FEE2E2;
+  color: #991B1B;
+}
+
+/* ===== Buttons ===== */
+.action-buttons {
+  display: flex;
+  gap: 8px;
+}
+
+.approve-btn {
+  background: #2D6A4F;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.approve-btn:hover {
+  background: #1B4332;
+}
+
+.reject-btn {
+  background: #d17f60;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.reject-btn:hover {
+  background: #8c2f08;
+}
+.confirm-btn {
+  background: #047885;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.confirm-btn:hover {
+  background: #035155;
+}
+/* Done text */
+.done-text {
+  color: #64748b;
+  font-weight: 600;
+}
+
+/* ===== States ===== */
+.empty-text {
+  text-align: center;
+  color: #6b7280;
+}
+
+.loader {
+  text-align: center;
+  color: #6b7280;
+}

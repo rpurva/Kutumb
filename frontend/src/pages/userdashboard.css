@@ -1,0 +1,253 @@
+/* ===== FULL PAGE BACKGROUND ===== */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+}
+.dashpagee {
+  width: 100%;
+  /* position: relative;
+  min-height: 90vh;
+  background-color: #ffffff;
+  overflow: hidden; */
+}
+
+.dashpage{
+  margin-top: 3px;
+  width: 100%;
+  position: relative;
+  min-height: 90vh;
+  background-color: #ffffff;
+  overflow: hidden;
+  
+    background-image: 
+    url('../assets/border.png'), 
+    url('../assets/border.png');
+              
+
+  background-repeat: 
+    repeat-x,  
+    repeat-x;
+    
+   
+
+  background-position: 
+    top left,
+    bottom left;
+
+  background-size: 
+    auto 11px, 
+    auto 11px;
+   
+}
+.dashpage::before,
+.dashpage::after {
+  content: "";
+  position: absolute;
+  width: 11px;
+  top: 10px;     
+  bottom: 10px; 
+
+  background-repeat: repeat-y;
+  background-size: 11px auto;
+  z-index: 1;
+}
+
+.dashpage::before {
+  left: 0;
+  background-image: url('../assets/bordervertical.png');
+}
+
+.dashpage::after {
+  right: 0;
+  background-image: url('../assets/borderverticalright.png');
+}
+
+
+
+
+.dashboard-header {
+  text-align: center;
+  margin-bottom: 2.5rem;
+  padding-top: 30px;
+}
+
+.dashboard-header h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 2.3rem;
+  color: #1E2A2F; 
+  letter-spacing: 1px;
+}
+
+.dashboard-header h2 span {
+  text-transform: uppercase;
+  color: #e9254c; 
+}
+
+.dashboard-header p {
+  color: #555;
+  font-size: 1rem;
+  margin-top: 5px;
+}
+
+
+.dashboard-actions.grid {
+  display:grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 1.8rem;
+  margin-top: 3rem;
+  max-width: 1400;
+
+ 
+}
+
+/* cards */
+.action-card {
+  background-color: #ffffff;
+  border-radius: 14px;
+  padding: 1.6rem;
+  text-align: center;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.3);
+  transition: all 0.3s ease;
+  cursor: pointer;
+  text-decoration: none;
+  color: #1E2A2F; 
+  border: 2px solid transparent;
+  height:165px;
+  align-items: center;
+  justify-content: center;
+}
+
+.action-card h4 {
+  font-size: 2rem;
+  margin-bottom: 0.6rem;
+}
+
+.action-card p {
+  margin: 0.3rem 0;
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
+
+.action-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 14px 28px rgba(0, 0, 0, 0.12);
+  border-color: #E9A825; /* Soft gold accent */
+}
+
+
+.action-card.highlight {
+  background: linear-gradient(135deg, #2F5D62, #244A4F); /* Muted teal gradient */
+  color: #F6F1E7;
+}
+
+.action-card.highlight strong {
+  display: block;
+  margin-top: 0.6rem;
+  font-size: 1.2rem;
+  color: #E9A825; 
+}
+
+
+.notice-section {
+  margin-top: 60px;
+  padding-bottom: 40px;
+}
+
+.notice-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 18px;
+}
+
+.notice-header h4 {
+  font-family: 'Playfair Display', serif;
+  color: #1E2A2F;
+  font-size: 1.4rem;
+}
+
+.notice-header a {
+  font-size: 14px;
+  text-decoration: none;
+  color: #2F5D62; 
+  font-weight: 600;
+}
+
+.notice-header a:hover {
+  color: #E9A825;
+}
+
+/* Notice Card */
+.notice-card {
+  background: #ffffff;
+  border-left: 6px solid #2F5D62; 
+  padding: 15px 18px;
+  margin-bottom: 14px;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+  transition: 0.3s ease;
+}
+
+.notice-card:hover {
+  border-left-color: #E9A825;
+  transform: translateX(4px);
+}
+
+.notice-card h6 {
+  margin-bottom: 6px;
+  font-weight: 600;
+  color: #1E2A2F;
+}
+
+.notice-card p {
+  margin-bottom: 6px;
+  font-size: 14px;
+  color: #444;
+}
+
+.notice-card small {
+  color: #888;
+  font-size: 12px;
+}
+.icon-box {
+  width: 40px;
+  height: 40px;
+  background-color: #f0dfb6;  
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 10px;
+  transition: 0.3s;
+ 
+}
+
+.icon-box:hover {
+  transform: scale(1.1);
+}
+
+.icon-box .icon {
+  font-size: 28px;   
+  color: #fc9761;
+
+}
+
+.icon-box img.icon {
+  width: 30px;
+  height: 30px;
+  object-fit: contain;
+}
+
+
+@media (max-width: 768px) {
+
+  .dashboard-header h2 {
+    font-size: 1.8rem;
+  }
+
+  .dashboard-actions.grid {
+    grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  }
+
+}

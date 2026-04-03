@@ -1,0 +1,147 @@
+.admindash{
+  margin-top: 3px;
+  width: 100%;
+  position: relative;
+  min-height: 90vh;
+  background-color: #ffffff;
+  overflow: hidden;
+  background-image: 
+    url('../assets/border.png'), 
+    url('../assets/border.png');
+              
+
+  background-repeat: 
+    repeat-x,  
+    repeat-x;
+    
+   
+
+  background-position: 
+    top left,
+    bottom left;
+
+  background-size: 
+    auto 11px, 
+    auto 11px;
+   
+}
+.admindash::before,
+.admindash::after {
+  content: "";
+  position: absolute;
+  width: 11px;
+  top: 10px;     
+  bottom: 10px; 
+
+  background-repeat: repeat-y;
+  background-size: 11px auto;
+  z-index: 1;
+}
+
+.admindash::before {
+  left: 0;
+  background-image: url('../assets/bordervertical.png');
+}
+
+.admindash::after {
+  right: 0;
+  background-image: url('../assets/borderverticalright.png');
+}
+
+
+
+
+.dashboard-container{
+  max-width: 100%;
+  max-height: 100%;
+ 
+  padding: 25px 20px;
+  
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.4);
+  position:relative;
+  
+  align-items: center;
+  justify-content: center;
+}
+.dashboard-title {
+  font-size: 28px;
+  font-weight: 700;
+  color: #1B4332;
+  margin-bottom: 30px;
+  margin-top: 20px;
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); /* fixed 3 columns */
+  gap: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+/* ===== Cards ===== */
+.stat-card:last-child {
+  grid-column: 2 / 3; /* move to middle column */
+}
+.stat-card {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 20px;
+  text-align: center;
+  text-decoration: none;
+  color: #022416;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.4);
+  transition: all 0.25s ease;
+  border: 1px solid #fbf6f6;
+  margin:30px;
+  
+}
+
+/* Hover */
+.stat-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+/* Title */
+.stat-card h5 {
+  font-size: 16px;
+  margin-bottom: 10px;
+  color: #032746;
+}
+
+
+.stat-card p {
+  font-size: 28px;
+  font-weight: 700;
+  margin: 0;
+  color: #1B4332;
+}
+
+.stat-card {
+ box-shadow: inset;
+    min-height: 120px;
+}
+/* .stat-card:nth-child(1) { border: 2px solid #2D6A4F; }
+.stat-card:nth-child(2) { border: 2px solid #f77f00; }
+.stat-card:nth-child(3) { border: 2px solid #0077b6; }
+.stat-card:nth-child(4) { border: 2px solid #6a4c93; }
+.stat-card:nth-child(5) { border: 2px solid #2a9d8f; }
+.stat-card:nth-child(6) { border: 2px solid #f46f9f; } */
+
+
+
+
+@media (max-width: 768px) {
+  
+  .stats-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .stat-card:last-child {
+    grid-column: auto; /* reset for mobile */
+  }
+  .dashboard-title {
+    font-size: 22px;
+  }
+}
