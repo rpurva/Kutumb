@@ -61,11 +61,16 @@ const AdminMaintenance = () => {
 
   // Group bills by resident
   const grouped = bills.reduce((acc, bill) => {
-    if (!acc[bill.user._id])
-      acc[bill.user._id] = { resident: bill.user, bills: [] };
-    acc[bill.user._id].bills.push(bill);
-    return acc;
-  }, {});
+  // ✅ prevent crash if user is null
+  if (!bill.user) return acc;
+
+  if (!acc[bill.user._id]) {
+    acc[bill.user._id] = { resident: bill.user, bills: [] };
+  }
+
+  acc[bill.user._id].bills.push(bill);
+  return acc;
+}, {});
 
   Object.values(grouped).forEach((group) => {
     group.bills.sort((a, b) => {
