@@ -16,13 +16,13 @@ A basic full-stack web application built using the MERN stack to manage resident
 - Payment Gateway: Razorpay
 
 ## What I Learned
-- Basics of full-stack web development
+- Basics of full-stack web developmentgit
 - Client-server architecture and REST APIs
 - Basic API integration and JWT authentication
 - Working with a payment gateway (Razorpay)
 
 ## How to Run
-1. Clone the repository: git clone 
+1. Clone the repository: git clone https://github.com/rpurva/Kutumb
 2. Install dependencies:
 cd backend
 npm install
